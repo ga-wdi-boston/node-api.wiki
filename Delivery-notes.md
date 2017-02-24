@@ -1,13 +1,14 @@
 
 Node is an environment, and it has it's own environment APIs in addition to Javascript.
-Filesytem
-CLI
-server
-HTTP modules
+* Filesytem
+* CLI
+* server
+* HTTP modules
 
 Browser is a different environment that has it's own APIs
-Such as the DOM
+* Such as the DOM
 
+The DOM is not available in Node, and the fs module is not available in the browser.
 We know about JavaScript and the browser environments, so let's look at some of Node's APIs. 
 One of the common uses for node is to write command line apps.
 
