@@ -20,18 +20,23 @@ In Node, error is always the first argument for **any** asynchronous call.
 
 readdir feeds data into the callback. If there's an error call the callback with error, null. If it's successful, call it with null, and the file.
 
-Big Picture: readdirSync doesn't take a callback. We prefer async, because we write web applications, and synchronous calls could cause a timeout error. Async is fast, efficient and less prone to breaking things.
+### Big Picture: 
+readdirSync doesn't take a callback. We prefer async, because we write web applications, and synchronous calls could cause a timeout error. Async is fast, efficient and less prone to breaking things.
 Synchronous methods are for use by experts. We will always use Async, that take callbacks.
 
+#### CFU
 What could cause an error when we're reading a directory? Wrong path.
 
+### Things to emphasize
 readFile - repeat formula - fs.readFile(file[, options], callback) is the signature. It takes a file, some options, and a callback.
 
 callback is the **last** argument, not necessarily the second
 After we look at the signature, we look at the code example.
 
+#### CFU
 What kind of errors can we get from readFile? Typing the file name wrong
 
+### Things to emphasize
 Second argument to callback is usually the success argument.  Refer to fs.readFile as 'the method' and the callback passed to it as 'the callback'.
 
 Make it clear that the method is feeding the data into the callback.
