@@ -1,4 +1,3 @@
-Welcome to the node-api wiki!
 
 Node is an environment, and it has it's own environment APIs in addition to Javascript.
 Filesytem
@@ -6,7 +5,7 @@ CLI
 server
 HTTP modules
 
-Broswer is a different environment that has it's own APIs
+Browser is a different environment that has it's own APIs
 Such as the DOM
 
 We know about JavaScript and the browser environments, so let's look at some of Node's APIs. 
