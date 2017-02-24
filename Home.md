@@ -1,0 +1,42 @@
+Welcome to the node-api wiki!
+
+Node is an environment, and it has it's own environment APIs in addition to Javascript.
+Filesytem
+CLI
+server
+HTTP modules
+
+Broswer is a different environment that has it's own APIs
+Such as the DOM
+
+We know about JavaScript and the browser environments, so let's look at some of Node's APIs. 
+One of the common uses for node is to write command line apps.
+
+##Lab 1
+Draw attention to similarities between methods and what they do.
+You **must** read the callback signature, because you don't have control over their order.
+readdir controls the order that these get called.
+In Node, error is always the first argument for **any** asynchronous call.
+
+readdir feeds data into the callback. If there's an error call the callback with error, null. If it's successful, call it with null, and the file.
+
+Big Picture: readdirSync doesn't take a callback. We prefer async, because we write web applications, and synchronous calls could cause a timeout error. Async is fast, efficient and less prone to breaking things.
+Synchronous methods are for use by experts. We will always use Async, that take callbacks.
+
+What could cause an error when we're reading a directory? Wrong path.
+
+readFile - repeat formula - fs.readFile(file[, options], callback) is the signature. It takes a file, some options, and a callback.
+
+callback is the **last** argument, not necessarily the second
+After we look at the signature, we look at the code example.
+
+What kind of errors can we get from readFile? Typing the file name wrong
+
+Second argument to callback is usually the success argument.  Refer to fs.readFile as 'the method' and the callback passed to it as 'the callback'.
+
+Make it clear that the method is feeding the data into the callback.
+
+For lab, compare 1 to 2, then 1 to 3, then 3 to 4.
+
+
+
