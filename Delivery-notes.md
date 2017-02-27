@@ -43,5 +43,9 @@ Make it clear that the method is feeding the data into the callback.
 
 For lab, compare 1 to 2, then 1 to 3, then 3 to 4.
 
-
+## Code Along
+Emphasize doing things step by step and checking our work. First, console.log inFile, make sure we have the right thing. Then pass it to the function. Make sure that function is running properly by moving the previous console.log into the function exported in `lib/hey-yall.js`. 
+Then create the error handler. Check that the error handler works correctly by passing an invalid file name. Then emphasize that we **now** know that we have valid data, so we can use it.  
+### CFUs
+As you go through, ask developers (using name cards) what we need to do next.  Ask them **how** they figured out what to do (referencing documentation or the annotate-along). 
 
